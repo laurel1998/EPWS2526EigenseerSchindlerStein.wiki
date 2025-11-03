@@ -1,0 +1,14 @@
+-siehe Issues -> Discussions?
+
+-Stakeholderanalyse (Besucher präzisieren)
+-Anforderungen überarbeiten (Betreiber und Veranstalter trennen)
+-Domänenmodell überarbeiten (Boundaries)
+-User Stories für MI-Sicht und Erlebnis
+-Wie können wir den Besucher:innen etwas über Medieninformatik vermitteln? Zusatzscreen? 
+-ADRs überprüfen: Optionen mit Pro/Con - Liste? (abgeleitet aus Anforderungen)
+-Choreographie -> Was passiert vorher? Was passiert nachher? 
+-POC != MVP: Richtige Verwendung der Begriffe? 
+-Bildklassifikation: Zunächst Konzentration auf einfache Sortierung z.B. nach Zeitstempel (später weitere Kriterien - überhaupt notwenig? Zugewinn?)
+-Feedback für Nutzer bei der Interaktion (z.B. Licht oder Ton), um Verwirrung zu vermeiden
+-Zufall bei der Interaktion um Spannung aufrecht zu erhalten
+-nächstes Audit: Evaluation des Prozesses einbinden 
