@@ -1,6 +1,6 @@
 - siehe Issues -> Discussions?
 
-- Stakeholderanalyse (Besucher präzisieren)
+- Stakeholderanalyse (Besucher präzisieren z.B. technikaffine Personen oder Kinder&Jugendliche)
 - Anforderungen überarbeiten (Betreiber und Veranstalter trennen)
 - Domänenmodell überarbeiten (Boundaries)
 - User Stories für MI-Sicht und Erlebnis
