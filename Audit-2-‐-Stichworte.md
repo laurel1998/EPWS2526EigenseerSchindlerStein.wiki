@@ -17,8 +17,11 @@
 
 - Konzeptionelle Modelle: 
 1. Domänenmodell: Version3 - aktuell in Iteration2
+
 -> schafft gemeinsames Verständnis und hilft zu sehen an welchem Punkt das Projekt steht
+
 2. Architekturmodell:
+
 - einzelne Systemkomponenten und wie sie miteinander kommunizieren 
 - in dieser Version ursprünglicher Plan 
 - im Prozess wurde deutlich, Unity ist unnötig schwergewichtig für unseren Use-Case 
