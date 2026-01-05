@@ -7,7 +7,7 @@
 - Three.js für das Frontend -> Ersatz für Demo-App
   -> Hört auf MQTT und erstellt eine Box pro Gerät
 - Websocket, um sich mit dem MQTT-Broker zu verbinden???
-- MQTT Explorer: IU für den Broker -> Welche Daten werden empfangen:
+- MQTT Explorer: UI für den Broker -> Welche Daten werden empfangen:
   -> Stability:
       0 -> Die Sicht ist nicht da
       1 -> Die Sicht ist vorhanden, aber ist kurz davor diese zu verlieren
