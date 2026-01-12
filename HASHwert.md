@@ -11,4 +11,4 @@ http://www.antilatency.com/antilatencyservice/environment?data=AntilatencyAltEnv
 
 
 Sudo-Befehl:
-./TrackingMinimalDemo AntilatencyAltEnvironmentHorizontalGrid~AgZ5ZWxsb3cFBbhTiT_cRqA-r45jvZqZmT4AAAAAAAAAAACamRk_AQQBBAACAAAEAgEAAQE AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+sudo ./TrackingMinimalDemo AntilatencyAltEnvironmentHorizontalGrid~AgZ5ZWxsb3cFBbhTiT_cRqA-r45jvZqZmT4AAAAAAAAAAACamRk_AQQBBAACAAAEAgEAAQE AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
