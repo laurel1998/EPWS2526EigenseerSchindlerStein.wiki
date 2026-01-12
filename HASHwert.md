@@ -8,3 +8,7 @@ http://www.antilatency.com/antilatencyservice/environment?data=AntilatencyAltEnv
 NEU: 
 
 http://www.antilatency.com/antilatencyservice/environment?data=AntilatencyAltEnvironmentHorizontalGrid~AgZ5ZWxsb3cFBbhTiT_cRqA-r45jvZqZmT4AAAAAAAAAAACamRk_AQQBBAACAAAEAgEAAQE&name=Fehlersuche
+
+
+Sudo-Befehl:
+./TrackingMinimalDemo AntilatencyAltEnvironmentHorizontalGrid~AgZ5ZWxsb3cFBbhTiT_cRqA-r45jvZqZmT4AAAAAAAAAAACamRk_AQQBBAACAAAEAgEAAQE AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
