@@ -1,3 +1,0 @@
-Idee zur Interaktion / Visualisierung:
-Man könnte überlegen, ob man das Thema der Jahreszeiten aufgreift. Zum Beispiel: Wenn vier Displays vorhanden sind, zeigen diese ohne Interaktion jeweils Frühling, Sommer, Herbst und Winter. Sobald eine Person in den Raum tritt, reagieren die Displays und zeigen alle dieselbe Jahreszeit. Kommt eine zweite Person hinzu, könnte sich die Darstellung aufteilen – etwa zwei Jahreszeiten gleichzeitig.
-Das wäre technisch anspruchsvoller, aber konzeptionell sehr spannend – eine Art „magischer“ Effekt, der gut zur Kombination aus Kunst, Technik und ein wenig Zauberei passt. Das ist eine schöne Idee, die Sie sich auch für zukünftige Präsentationen merken sollten. (aber kein Muss! Ist auch so schon komplex genug)
